@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://aarishjafri-dev.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Backend+Developer+%E2%80%94+Node.js+%C2%B7+Express+%C2%B7+MongoDB;Android+apps+with+React+Native+%2B+Kotlin;Author+of+2+open-source+npm+packages;Microservices+%C2%B7+Kafka+%C2%B7+Stripe+%C2%B7+Docker" alt="Backend Developer — Node.js, Express, MongoDB. Android apps with React Native and Kotlin. Author of 2 open-source npm packages." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Backend+Developer+%E2%80%94+Node.js+%C2%B7+Express+%C2%B7+MongoDB;Android+apps+with+React+Native+%2B+Kotlin;Author+of+3+open-source+npm+packages;Microservices+%C2%B7+Kafka+%C2%B7+Stripe+%C2%B7+Docker" alt="Backend Developer — Node.js, Express, MongoDB. Android apps with React Native and Kotlin. Author of 3 open-source npm packages." />
   </a>
 </p>
 
@@ -24,7 +24,7 @@ I'm a **Backend Developer** in Karachi, Pakistan, building scalable APIs, micros
 
 - ⚙️ **Backend:** Node.js, Express, MongoDB, PostgreSQL, Redis, Kafka, Socket.IO, Stripe webhooks
 - 📱 **Mobile:** Android apps in React Native, with native **Kotlin** modules for things JavaScript can't reach
-- 📦 **Open source:** I publish and maintain npm packages, with tests, CI and signed releases
+- 📦 **Open source:** I publish and maintain npm packages in TypeScript and JavaScript, with tests, CI and signed releases
 - 🌱 Currently exploring **Go**
 - 💬 Ask me about Node.js, microservices, payments or Android native modules
 - ⚡ Open to new opportunities: [let's talk](mailto:aarishhassan98@gmail.com)
@@ -35,6 +35,7 @@ I'm a **Backend Developer** in Karachi, Pakistan, building scalable APIs, micros
 
 | Package | What it does | Links |
 | :-- | :-- | :-- |
+| **[stripe-webhook-kit](https://github.com/HassanAarish/stripe-webhook-kit)** <br> [![npm](https://img.shields.io/npm/v/stripe-webhook-kit?style=flat-square&color=2dd4bf&label=npm)](https://www.npmjs.com/package/stripe-webhook-kit) | Stripe webhooks done right: signature verification, exactly-once processing with MongoDB, Redis or in-memory stores, and fully typed handlers for Express, Next.js, Hono and Bun. | [Docs](https://github.com/HassanAarish/stripe-webhook-kit#readme) · [npm](https://www.npmjs.com/package/stripe-webhook-kit) |
 | **[dynamic-table-pkg](https://github.com/HassanAarish/dynamic-table-pkg)** <br> [![npm](https://img.shields.io/npm/v/dynamic-table-pkg?style=flat-square&color=2dd4bf&label=npm)](https://www.npmjs.com/package/dynamic-table-pkg) | React table with client-side and server-side pagination, loading, empty and error states. TypeScript, React 18 & 19. | [Live demo](https://stackblitz.com/github/HassanAarish/dynamic-table-pkg/tree/main/examples/demo?file=src%2FApp.tsx) · [npm](https://www.npmjs.com/package/dynamic-table-pkg) |
 | **[translation-check](https://github.com/HassanAarish/translation-check)** <br> [![npm](https://img.shields.io/npm/v/@aarishjafri/translation-check?style=flat-square&color=2dd4bf&label=npm)](https://www.npmjs.com/package/@aarishjafri/translation-check) | CLI that reads any web page in a real browser and reports translation problems: untranslated text, wrong formats, leaked placeholders. Runs locally. | [Docs](https://github.com/HassanAarish/translation-check#readme) · [npm](https://www.npmjs.com/package/@aarishjafri/translation-check) |
 
